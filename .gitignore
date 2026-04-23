@@ -1,0 +1,26 @@
+# Dependencies & caches
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/dist/
+**/build/
+*.egg-info/
+
+# Environments & secrets
+**/.venv/
+**/venv/
+**/.env
+!**/.env.example
+
+# IDE / OS
+**/.vscode/
+**/.idea/
+.DS_Store
+Thumbs.db
+
+# Local tooling / secrets
+**/.claude/
+
+# App data (do not publish)
+*.sqlite3
+**/backend/storage/

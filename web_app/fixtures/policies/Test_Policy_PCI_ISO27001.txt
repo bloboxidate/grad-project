@@ -1,0 +1,106 @@
+================================================================================
+                    INFORMATION SECURITY & COMPLIANCE POLICY
+                         Test Document for Gap Analysis
+                    (PCI DSS & ISO 27001 Assessment)
+================================================================================
+Document Version: 1.0
+Effective Date: 2026-02-13
+Classification: Internal Use
+================================================================================
+
+1. PURPOSE AND SCOPE
+--------------------
+This policy defines security and compliance requirements for systems that process,
+store, or transmit sensitive data. It applies to all employees, contractors, and
+third parties with access to cardholder data or confidential information.
+
+2. NETWORK SECURITY
+------------------
+2.1 Firewall Configuration
+All network traffic must pass through approved firewalls. Firewall rules are
+reviewed quarterly. Default deny-all is enforced at the perimeter.
+
+2.2 Network Segmentation
+Network segmentation is mandatory for environments handling cardholder data.
+Segmentation boundaries are documented. (Note: Detailed segmentation criteria
+and zone definitions are under review.)
+
+3. ACCESS CONTROL
+-----------------
+3.1 User Access Management
+Access to systems is granted on a need-to-know basis. New access requires
+manager approval. User access reviews are conducted annually.
+Multi-factor authentication (MFA) is required for administrative and remote
+access; MFA for all access types is planned for next quarter.
+
+3.2 Access Control Policy (Req 7.2 / A.9.1.2)
+Formal access control policy is maintained. Access rights are reviewed upon
+role change or termination. Physical and logical access are both covered.
+
+4. CRYPTOGRAPHY AND DATA PROTECTION
+-----------------------------------
+4.1 Encryption for Data in Transit (Req 4.1)
+Strong cryptography (TLS 1.2 or higher) is used for transmission of cardholder
+data and sensitive information over public networks. TLS 1.0/1.1 is being
+phased out by end of year.
+
+4.2 Cryptographic Key Management (Req 3.6 / A.8.31)
+Cryptographic keys are stored in an access-controlled keystore. Key rotation
+is performed annually. Procedures for secure key storage and access are
+documented at a high level; detailed key lifecycle procedures are in development.
+
+5. VULNERABILITY MANAGEMENT
+---------------------------
+5.1 Vulnerability Scanning (Req 11.2.1 / A.12.6.1)
+Internal and external vulnerability scans are performed quarterly. Critical
+and high findings are remediated within 30 days. Scan tools and methodology
+are defined in a separate standard (reference: Vulnerability Management Standard).
+
+5.2 Anti-Malware (Req 5.1 / A.12.2.1)
+Anti-malware solutions are deployed on all workstations and servers.
+Definitions are updated automatically. Real-time scanning is enabled.
+
+6. LOGGING AND MONITORING
+-------------------------
+6.1 Audit Logging (Req 10.2 / A.12.4.1)
+Audit logs are enabled for access to cardholder data and critical systems.
+Logs are reviewed daily for anomalies. Current log retention is 12 months;
+extension to 36 months is planned. Detailed log review procedures and
+schedules are documented in the Security Operations Runbook.
+
+7. INCIDENT RESPONSE
+--------------------
+7.1 Incident Response Procedures (Req 12.10 / A.16.1.7)
+An incident response plan is maintained and tested annually. The plan
+includes roles, escalation paths, and communication procedures. Post-incident
+reviews are conducted for significant events.
+
+8. THIRD-PARTY AND SUPPLIER MANAGEMENT
+--------------------------------------
+8.1 Third-Party Service Provider Management (Req 12.8 / A.15.1.3)
+Third parties with access to cardholder data or critical systems are
+identified and assessed. Contracts include security and compliance
+requirements. Ongoing monitoring and review frequency are defined in the
+Vendor Risk Management policy (annual review; continuous monitoring
+procedures to be formalized).
+
+9. SECURE DEVELOPMENT AND CHANGE MANAGEMENT
+-------------------------------------------
+Secure development lifecycle is followed for in-house applications.
+Change management requires approval for production changes. Code reviews
+and testing are performed before release.
+
+10. PHYSICAL SECURITY
+--------------------
+Data centers and server rooms are protected by access controls (badges,
+CCTV). Visitor access is logged. Clear desk and clear screen policy
+applies in areas handling sensitive data.
+
+11. ACCEPTANCE AND REVIEW
+-------------------------
+This policy is approved by the Chief Information Security Officer. It is
+reviewed annually or when significant changes occur.
+
+================================================================================
+                              END OF DOCUMENT
+================================================================================

@@ -1,0 +1,56 @@
+PCI DSS Security Policy (Draft for Testing)
+Document status: Draft for automated compliance-checker testing only; not approved for operational use.
+
+1) Purpose
+This policy defines security expectations for systems that store, process, or transmit payment card data and for personnel who support those systems.
+
+2) Scope
+This policy applies to the Cardholder Data Environment (CDE) and connected systems that can impact CDE security, including networks, servers, endpoints, applications, and third parties with access.
+
+3) Roles and responsibilities
+Security Team: Owns security standards and oversight.
+
+IT Operations: Implements configuration, patching, and system administration.
+
+Application Owners: Ensure applications meet security requirements.
+
+All Personnel: Follow access and data-handling requirements.
+
+4) Data classification and handling
+Cardholder data and authentication data must be handled securely and only used for authorized business purposes. Sensitive data should be minimized and shared only on a need-to-know basis.
+
+5) Storage and retention
+Cardholder data retention should be limited to business needs and relevant legal requirements. Retention periods and destruction procedures will be defined by the Data Owner (TBD).
+
+6) Transmission security
+Sensitive card-related data transmitted across open or public networks must be protected using secure communication methods. Only approved secure protocols should be used.
+
+7) Access control
+Access to CDE systems must be restricted to authorized individuals based on role. Access approvals will be documented, and access should be removed when no longer needed.
+
+8) Authentication
+All users must authenticate prior to accessing CDE systems. Passwords must be strong, and authentication mechanisms should be reviewed periodically.
+
+9) Logging and monitoring
+Security-relevant events should be logged to support troubleshooting and security investigations. Logs should be reviewed regularly, and alerting should be enabled where appropriate.
+
+10) Vulnerability management
+Systems should be kept up to date with vendor security patches. Vulnerabilities should be addressed in a timely manner based on risk.
+
+11) Secure configuration and change management
+Systems should follow secure configuration practices. Changes to CDE-connected systems should be reviewed and approved prior to deployment.
+
+12) Incident response
+Security incidents must be reported promptly to the Security Team. Incident response procedures will be maintained and updated as needed (TBD).
+
+13) Third-party management
+Third parties with access to CDE systems or data must follow contractual security requirements. Third-party security posture should be evaluated periodically.
+
+14) Training and awareness
+Personnel with access to CDE systems must complete security training upon hire and periodically thereafter.
+
+15) Exceptions and enforcement
+Exceptions must be documented and approved by management. Violations of this policy may result in disciplinary action.
+
+16) Review cycle
+This policy should be reviewed periodically and updated when significant changes occur.
